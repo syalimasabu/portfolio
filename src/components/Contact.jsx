@@ -3,64 +3,77 @@ import React from "react";
 const Contact = () => {
   return (
     <div style={styles.container}>
-      <h2 style={styles.heading}>Contact Me</h2>
+      
+      <div style={styles.card}>
+        <h2 style={styles.heading}>Contact Me</h2>
 
-      {/* Contact Information */}
-      <div style={styles.infoBox}>
-        <p><strong>📍 Address:</strong> TC 51/2491(1)<br/>Gourisankaram Njalikonam Aramada PO</p>
-        <p><strong>📧 Email:</strong> saluparu78@gmail.com</p>
-        <p><strong>📞 Phone:</strong> 6282707179</p>
+        {/* Contact Information */}
+        <div style={styles.infoBox}>
+          <p style={styles.infoItem}>
+            <span style={styles.icon}>📍</span>
+            <strong> Address:</strong><br />
+            TC 51/2491(1), Gourisankaram <br />
+            Njalikonam, Aramada PO
+          </p>
+
+          <p style={styles.infoItem}>
+            <span style={styles.icon}>📧</span>
+            <strong> Email:</strong> saluparu78@gmail.com
+          </p>
+
+          <p style={styles.infoItem}>
+            <span style={styles.icon}>📞</span>
+            <strong> Phone:</strong> 6282707179
+          </p>
+        </div>
       </div>
-</div>
+
+    </div>
   );
 };
 
 const styles = {
   container: {
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    minHeight: "50vh",
+    padding: "40px 20px",
+    background: "linear-gradient(135deg, #e0c3fc, #f9f9ff)"
+  },
+
+  card: {
+    backgroundColor: "white",
+    padding: "40px 30px",
+    borderRadius: "15px",
+    boxShadow: "0 10px 25px rgba(0,0,0,0.15)",
+    maxWidth: "500px",
+    width: "100%",
     textAlign: "center",
-    padding: "60px 20px",
-    background: "linear-gradient(135deg, #e0c3fc, #f9f9ff)",
-    minHeight: "100vh"
+    transition: "0.3s"
   },
+
   heading: {
-    fontSize: "30px",
+    fontSize: "32px",
     marginBottom: "30px",
-    color: "#6a1b9a"
+    color: "#6a1b9a",
+    fontWeight: "bold",
+    letterSpacing: "1px"
   },
+
   infoBox: {
-    marginBottom: "40px",
     fontSize: "16px",
-    color: "#333",
+    color: "#444",
     lineHeight: "1.8"
   },
-  formBox: {
-    maxWidth: "400px",
-    margin: "0 auto",
-    display: "flex",
-    flexDirection: "column",
-    gap: "15px"
+
+  infoItem: {
+    marginBottom: "20px"
   },
-  input: {
-    padding: "12px",
-    borderRadius: "8px",
-    border: "1px solid #ccc",
-    fontSize: "14px"
-  },
-  textarea: {
-    padding: "12px",
-    borderRadius: "8px",
-    border: "1px solid #ccc",
-    fontSize: "14px",
-    minHeight: "100px"
-  },
-  button: {
-    padding: "12px",
-    borderRadius: "8px",
-    border: "none",
-    backgroundColor: "#7C83FD",
-    color: "white",
-    fontSize: "15px",
-    cursor: "pointer"
+
+  icon: {
+    fontSize: "18px",
+    marginRight: "5px"
   }
 };
 

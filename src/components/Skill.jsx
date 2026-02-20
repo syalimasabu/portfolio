@@ -1,62 +1,82 @@
-import React from 'react'
+import React from "react";
+import { Card, CardContent, Typography, Grid } from "@mui/material";
+
 const Skill = () => {
   return (
-    <div style={styles.container}>
-      <h2 style={styles.mainHeading}>My Technical Skills</h2>
+    <div
+      style={{
+        padding: "60px 20px",
+        background: "linear-gradient(135deg, #f3e7ff, #e0c3fc)",
+        minHeight: "100vh",
+        textAlign: "center",
+      }}
+    >
+      <Typography
+        variant="h4"
+        sx={{ mb: 5, fontWeight: "bold", color: "#6a1b9a" }}
+      >
+        My Technical Skills
+      </Typography>
 
-      <div style={styles.section}>
-        <h3 style={styles.heading}>Frontend Development</h3>
-        <ul style={styles.list}>
-          <li>HTML -Creating structured and semantic web pages</li>
-          <li>CSS -Styling responsive and modern user interfaces</li>
-          <li>JavaScript - Adding interactivity and dynamic behavior</li>
-          <li>React.js -Building reusable UI components and SPA applications</li>
-        </ul>
-      </div>
+      <Grid container spacing={4} justifyContent="center">
+        
+        {/* Frontend Card */}
+        <Grid item xs={12} md={5}>
+          <Card
+            sx={{
+              padding: 3,
+              borderRadius: 4,
+              boxShadow: 5,
+              transition: "0.3s",
+              "&:hover": { transform: "scale(1.05)" },
+            }}
+          >
+            <CardContent>
+              <Typography
+                variant="h5"
+                sx={{ mb: 2, color: "#7C83FD", fontWeight: "bold" }}
+              >
+                Frontend Development
+              </Typography>
 
-      <div style={styles.section}>
-        <h3 style={styles.heading}>Backend Development</h3>
-        <ul style={styles.list}>
-          <li>Node.js - Server-side development using JavaScript</li>
-          <li>Express.js - Creating RESTful APIs and backend logic</li>
-          <li>MongoDB - Managing NoSQL databases efficiently</li>
-        </ul>
-      </div>
+              <Typography>✔ HTML – Structured web pages</Typography>
+              <Typography>✔ CSS – Responsive UI design</Typography>
+              <Typography>✔ JavaScript – Dynamic behavior</Typography>
+              <Typography>✔ React.js – SPA & reusable components</Typography>
+            </CardContent>
+          </Card>
+        </Grid>
+
+        {/* Backend Card */}
+        <Grid item xs={12} md={5}>
+          <Card
+            sx={{
+              padding: 3,
+              borderRadius: 4,
+              boxShadow: 5,
+              transition: "0.3s",
+              "&:hover": { transform: "scale(1.05)" },
+            }}
+          >
+            <CardContent>
+              <Typography
+                variant="h5"
+                sx={{ mb: 2, color: "#7C83FD", fontWeight: "bold" }}
+              >
+                Backend Development
+              </Typography>
+
+              <Typography>✔ Node.js – Server-side development</Typography>
+              <Typography>✔ Express.js – RESTful APIs</Typography>
+              <Typography>✔ MongoDB – NoSQL database management</Typography>
+              <Typography>✔ API Testing</Typography>
+            </CardContent>
+          </Card>
+        </Grid>
+
+      </Grid>
     </div>
   );
 };
 
-const styles = {
-  container: {
-    textAlign: "center",
-    padding: "50px 20px",
-    background: "linear-gradient(135deg, #f3e7ff, #e0c3fc)",
-    minHeight: "100vh"
-  },
-  mainHeading: {
-    fontSize: "30px",
-    marginBottom: "40px",
-    color: "#6a1b9a"
-  },
-  section: {
-    marginBottom: "40px"
-  },
-  heading: {
-    fontSize: "22px",
-    color: "#7C83FD",
-    marginBottom: "15px"
-  },
-  list: {
-    listStyleType: "none",
-    padding: 0,
-    lineHeight: "1.8",
-    fontSize: "16px",
-    maxWidth: "600px",
-    margin: "0 auto",
-    color: "#333"
-  }
-};
-
-
-
-export default Skill
+export default Skill;

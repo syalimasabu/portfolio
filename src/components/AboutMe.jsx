@@ -1,57 +1,116 @@
-import React from 'react'
+import { Button, Box, Typography, Paper } from "@mui/material";
+import React from "react";
+import { Link } from "react-router-dom";
+import photo from "../assets/photo.jpeg";
+import { TypeAnimation } from "react-type-animation";
+
 const AboutMe = () => {
   return (
-    <div style={{
-      textAlign: "center",
-      padding: "40px 20px",
-      background: "linear-gradient(135deg, #f3e7ff, #e0c3fc)",
-      minHeight: "100vh"
-    }}>
-
-      <img 
-        src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVk34DPmi_H0yY1SBbd61RJi4WfegVpcwGA&s'
-        alt="Syalima Sabu"
-        style={{
-          width: "170px",
-          height: "170px",
-          borderRadius: "50%",
-          objectFit: "cover",
-          boxShadow: "0 6px 15px rgba(0,0,0,0.2)",
-          marginBottom: "20px"
+    <Box
+      sx={{
+        minHeight: "50vh",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        background: "linear-gradient(135deg, #f3e7ff, #e0c3fc)",
+        padding: 3,
+      }}
+    >
+      <Paper
+        elevation={6}
+        sx={{
+          maxWidth: 750,
+          width: "100%",
+          textAlign: "center",
+          padding: 5,
+          borderRadius: 4,
         }}
-      /> 
+      >
+        {/* Profile Image */}
+        <Box
+          component="img"
+          src={photo}
+          alt="Syalima Sabu"
+          sx={{
+            width: 220,          // 🔥 Enlarged
+            height: 250,
+            borderRadius: "50%", // Perfect circle
+            objectFit: "cover",
+            boxShadow: "0 8px 20px rgba(0,0,0,0.25)",
+            mb: 3,
+            transition: "0.4s",
+            "&:hover": {
+              transform: "scale(1.05)",
+            },
+          }}
+        />
 
-      <h2 style={{ color: "#7C83FD", fontSize: "28px" }}>
-        Syalima Sabu
-      </h2> 
+        {/* Name */}
+        <Typography
+          variant="h4"
+          sx={{ fontWeight: "bold", color: "#6a1b9a", mb: 2 }}
+        >
+          Syalima Sabu
+        </Typography> 
+        <Typography>
+          <TypeAnimation sequence={["MERN STACK DEVELOPER",2000]}/>
 
-      <p style={{
-        maxWidth: "700px",
-        margin: "15px auto",
-        fontSize: "16px",
-        lineHeight: "1.7",
-        color: "#333"
-      }}>
-        Hello! I am a <strong>MERN Stack Student</strong> with a strong 
-        interest in web development and modern technologies. I enjoy 
-        building responsive, user-friendly, and dynamic web applications 
-        that provide a great user experience.
-      </p>
+        </Typography>
 
-      <p style={{
-        maxWidth: "700px",
-        margin: "15px auto",
-        fontSize: "16px",
-        lineHeight: "1.7",
-        color: "#333"
-      }}>
-        I have experience working with <strong>React, Node.js, and MongoDB</strong>. 
-        I am passionate about learning new technologies and continuously 
-        improving my skills to become a professional full-stack developer.
-      </p>
+        {/* Description */}
+        <Typography sx={{ mb: 2, color: "#444", lineHeight: 1.8 }}>
+          Hello! I am a <strong>MERN Stack Student</strong> passionate about
+          building modern, responsive and user-friendly web applications.
+        </Typography>
 
-    </div>
-  )
-}
+        <Typography sx={{ mb: 4, color: "#444", lineHeight: 1.8 }}>
+          I have hands-on experience with <strong>React, Node.js, and MongoDB</strong> 
+          and continuously work on improving my full-stack development skills.
+        </Typography>
 
-export default AboutMe
+        {/* Buttons */}
+        <Box>
+          <Button
+            component={Link}
+            to="/skill"
+            variant="contained"
+            sx={{
+              backgroundColor: "#7C83FD",
+              px: 4,
+              py: 1,
+              mr: 2,
+              borderRadius: 3,
+              fontWeight: "bold",
+              "&:hover": {
+                backgroundColor: "#5a61d6",
+              },
+            }}
+          >
+            Skills
+          </Button>
+
+          <Button
+            component={Link}
+            to="/education"
+            variant="contained"
+            sx={{
+              backgroundColor: "#7C83FD",
+              px: 4,
+              py: 1,
+              mr: 2,
+              borderRadius: 3,
+              fontWeight: "bold",
+              "&:hover": {
+                backgroundColor: "#5a61d6",
+              },
+            }}
+          >
+            Education
+          </Button>
+        </Box>
+      </Paper>
+    </Box>
+  );
+};
+
+export default AboutMe;

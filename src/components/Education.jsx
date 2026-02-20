@@ -1,32 +1,35 @@
-import React from 'react'
+import React from "react";
 
 const Education = () => {
   return (
     <div style={styles.container}>
-      <h2 style={styles.heading}>My Education</h2>
+      <h2 style={styles.heading}>Educational Background</h2>
 
       <div style={styles.card}>
-        <h3 style={styles.title}>10th Grade</h3>
+        <h3 style={styles.title}>Secondary Education</h3>
         <p style={styles.text}>
-          Completed my 10th from <strong>GGHSS Cottonhill</strong>
+          Successfully completed 10th Grade from{" "}
+          <strong>GGHSS Cottonhill</strong>.
         </p>
-        <p style={styles.year}>2019 - 2020</p>
+        <p style={styles.year}>2019 – 2020</p>
       </div>
 
       <div style={styles.card}>
-        <h3 style={styles.title}>Higher Secondary (Plus Two)</h3>
+        <h3 style={styles.title}>Higher Secondary Education</h3>
         <p style={styles.text}>
-          Completed Plus Two from <strong>GGHSS Cottonhill</strong>
+          Completed Higher Secondary (Plus Two) from{" "}
+          <strong>GGHSS Cottonhill</strong>.
         </p>
-        <p style={styles.year}>2020 - 2022</p>
+        <p style={styles.year}>2020 – 2022</p>
       </div>
 
       <div style={styles.card}>
-        <h3 style={styles.title}>Bachelor's Degree</h3>
+        <h3 style={styles.title}>Bachelor of Science (BSc Chemistry)</h3>
         <p style={styles.text}>
-          Completed my Degree in Bsc Chemistry from <strong>HHMSPB NSS COLLEGE FOR WOMEN</strong>
+          Pursued Bachelor's Degree in Chemistry from{" "}
+          <strong>HHMSPB NSS College for Women</strong>.
         </p>
-        <p style={styles.year}>2022 - 2025 Batch</p>
+        <p style={styles.year}>2022 – 2025</p>
       </div>
     </div>
   );
@@ -35,38 +38,48 @@ const Education = () => {
 const styles = {
   container: {
     textAlign: "center",
-    padding: "60px 20px",
+    padding: "70px 20px",
     background: "linear-gradient(135deg, #f3e7ff, #e0c3fc)",
-    minHeight: "100vh"
+    minHeight: "100vh",
   },
+
   heading: {
-    fontSize: "30px",
-    marginBottom: "40px",
-    color: "#6a1b9a"
+    fontSize: "34px",
+    marginBottom: "50px",
+    color: "#5e35b1",
+    fontWeight: "bold",
+    letterSpacing: "1px",
   },
+
   card: {
     backgroundColor: "#ffffff",
-    maxWidth: "500px",
-    margin: "20px auto",
-    padding: "25px",
-    borderRadius: "15px",
-    boxShadow: "0 8px 20px rgba(0,0,0,0.1)"
+    maxWidth: "550px",
+    margin: "25px auto",
+    padding: "30px",
+    borderRadius: "18px",
+    boxShadow: "0 10px 25px rgba(0,0,0,0.12)",
+    transition: "all 0.3s ease",
   },
+
   title: {
-    fontSize: "20px",
-    marginBottom: "10px",
-    color: "#7C83FD"
+    fontSize: "22px",
+    marginBottom: "12px",
+    color: "#7C83FD",
+    fontWeight: "600",
   },
+
   text: {
     fontSize: "16px",
-    color: "#333",
-    marginBottom: "8px"
+    color: "#444",
+    marginBottom: "10px",
+    lineHeight: "1.7",
   },
+
   year: {
     fontWeight: "bold",
-    color: "#6a1b9a"
-  }
+    color: "#6a1b9a",
+    fontSize: "15px",
+  },
 };
 
-
-export default Education
+export default Education;
